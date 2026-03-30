@@ -1,0 +1,22 @@
+{
+  "name": "nuxt-tic-tac-toe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "latest",
+    "nuxt": "latest",
+    "typescript": "latest",
+    "vue-tsc": "latest"
+  },
+  "dependencies": {
+    "@pinia/nuxt": "latest",
+    "pinia": "latest"
+  }
+}
